@@ -1,92 +1,175 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Mohamed%20Hihi&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Digital%20Development%20Student%20%C2%B7%20CMC%20Rabat&descAlignY=60&descSize=18" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7A5&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer+in+the+making;HTML+%7C+CSS+%7C+JavaScript+%7C+React;PHP+%26+MySQL+%7C+Bootstrap;Open+to+internships+%26+collaboration" alt="Typing SVG" />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=USERNAME&label=Profile+views&color=0e75b6&style=for-the-badge" />
-<img src="https://img.shields.io/badge/Rabat-Morocco-c1272d?style=for-the-badge&logo=googlemaps&logoColor=white" />
-<img src="https://img.shields.io/badge/Open%20to-Work-00f7a5?style=for-the-badge" />
-
-</div>
+<p align="center">
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExb3E1d2k0N214NjJscWx4YmR2aHZ0bnh2amluaWxteGc2a2NvNHY5YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nZ8HKcnfNWCOI/giphy.gif" width="400">
+</p>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=A9FE&center=true&vCenter=true&width=500&lines=I+am+MOHAMED+El+HIHI;Technicien+Specialisée;En+develepement+digital;" alt="Typing SVG" />
+  </a>
+</p>
 
 ---
 
-## 👨‍💻 About me
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=red&center=true&vCenter=true&width=500&lines=my+digital+toolbelt" alt="Typing SVG" />
+  </a>
+</p>
 
-<pre>
-┌──────────────────────────────────────────────┐
-│ Name      : Mohamed Hihi                     │
-│ Role      : Digital Development Student      │
-│ School    : CMC – Rabat                      │
-│ Stack     : HTML, CSS, JS, React, PHP, MySQL │
-│ Cert      : Microsoft – Querying & Modifying │
-│             Data with Transact-SQL (Oct 2026)│
-│ Status    : Learning • Building • Shipping   │
-└──────────────────────────────────────────────┘
-</pre>
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHBicWJicWJicWJicWJicWJicWJicWJicWJicWJicWJicWJp/L1R1tvIMcyH9S/giphy.gif" align="right" width="160" />
 
-> 🚢 *A ship in harbor is safe, but that is not what ships are built for.*
+- 🎓 **Background:** Specialized Technician in Digital Development.
+- 💻 **Tech Enthusiast:** Crafting modern, high-performance web experiences.
+- 🎯 **Current Focus:** Mastering **Advanced Python** and Modern **Frontend Architecture**.
+- 💬 **Quote:** *"Wake up to reality. Growth begins where your comfort zone ends."*
 
 ---
 
-## 🛠️ Tech Stack
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=A9FE&center=true&vCenter=true&width=500&lines=my+digital+skills" alt="Typing SVG" />
+  </a>
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,py,arduino,c,discord,gmail,instagram,linkedin,pycharm,vscode,windows,github&theme=dark" />
+</p>
+     <p align="center">
+---
 
-<div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,php,mysql,git,github,vscode,figma&perline=11" />
+## 🧑‍💻 About Me
 
-</div>
+- ✦︎ 🎓 Digital Development Student  
+- ✦︎ 💻 Passionate about Web Development  
+- ✦︎ 🚀 Future Full Stack Developer  
+- ✦︎  🌱 Learning React, PHP & Backend  
+- ✦︎ ⚡ I build modern & creative websites
+- ✦︎ 🌍  I'm based in The Moon 🌚<br>
+- ✦︎ ✉️  You can contact me at mohamedhihi361@gmail.com<br>
+- ✦︎ 🚀  I'm currently working on my own project <br>
+- ✦︎ 🧠  I'm learning Swift / Flutter and some other languages 💪🏼<br>
+<br>
+<a href="https://github.com/Mohamed22-Dev" target="_blank" rel="noreferrer">
+  <img src="https://img.shields.io/github/followers/Mohamed22-Dev?logo=github&style=for-the-badge&color=00F7FF&labelColor=0f172a" />
+</a>
+
+---
+<h2 align="center">🧠 Soft Skills</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=8A2BE2&center=true&vCenter=true&width=600&lines=Problem+Solving+⚡;Creative+Thinking+🎨;Team+Work+🤝;Strong+Communication+💬;Fast+Learner+🚀;Adaptability+🔥" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Problem%20Solving-0f172a?style=for-the-badge&logo=hackthebox&logoColor=8A2BE2"/>
+  <img src="https://img.shields.io/badge/Team%20Work-020617?style=for-the-badge&logo=teamspeak&logoColor=22c55e"/>
+  <img src="https://img.shields.io/badge/Communication-0f172a?style=for-the-badge&logo=googlechat&logoColor=38bdf8"/>
+  <img src="https://img.shields.io/badge/Creativity-020617?style=for-the-badge&logo=adobe&logoColor=f472b6"/>
+  <img src="https://img.shields.io/badge/Time%20Management-0f172a?style=for-the-badge&logo=clockify&logoColor=facc15"/>
+  <img src="https://img.shields.io/badge/Adaptability-020617?style=for-the-badge&logo=dependabot&logoColor=fb7185"/>
+</p>
+
+---
+<h2 align="center">📊 GitHub Stats</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/My%20GitHub%20Activity-00FFAA?style=for-the-badge&logo=github&logoColor=black">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Mohamed22-Dev&theme=github-dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohamed22-Dev&theme=react-dark&hide_border=true" width="500" />
+</p>
 
 ---
 
-## 📊 GitHub Stats
+## 🌐 Featured Projects
 
-<div align="center">
+### 💻 Project 1 – Portfolio Website
+🔗 https://github.com/mohamedHIHI-dev.github.io/Portfolio-\portfolio.vercel.app/ <br>
+✨ Modern UI / Responsive / Fast  
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=USERNAME&theme=tokyonight&hide_border=true&background=0d1117" />
-
-</div>
+<p align="center">
+  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeWJ5NXdxOWQ0dG9qY3E4eHB0MWc1YnoxMjFqMHgwZHNxZTR1NjNzaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT9IgzoKnwFNmISR8I/giphy.gif" width="250" alt="Project animation"/>
+</p>
 
 ---
 
-## 🏆 Trophies
+### 🛒 Project 2 – Calculatrice-Scientifique
+🔗 https://github.com/mohamedHIHI-Dev/Calculatrice-Scientifique <br>
+⚡ React + API + Payment Integration  
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" />
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" width="100%" />
-
-</div>
+<p align="center">
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnk3ajJud2Q4bTk1OHMwbWZnZ3kwaTQzamMxMjM0YWFsYW5uY3luMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7buibpMgSBln8dNu/giphy.gif" width="250" alt="Creative project animation"/>
+</p>
 
 ---
 
-## 📫 Let's connect
+### 📱 Project 3 – Drone-Autonome
+🔗 https://github.com/mohamedHIHI/-Dev/Drone-Autonome <br>
+🚀 Clean Design + Smooth UX  
 
-<div align="center">
+<p align="center">
+  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="250"/>
+</p>
 
-<a href="https://github.com/USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
 
-</div>
+## 🌐 Connect With Me
+
+
+<p align="center"> 
+  <a href="https://github.com/Mohamed22-Dev" target="_blank" rel="noreferrer"> 
+    <picture> 
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> 
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> 
+      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> 
+    </picture> 
+  </a> 
+  
+  <a href="https://www.linkedin.com/in/mohamed-el-hairche-7761193b6/" target="_blank" rel="noreferrer"> 
+    <picture> 
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> 
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> 
+      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> 
+    </picture> 
+  </a>
+   <a href="https://mohamed22-dev.github.io/Portfolio-/">
+    <img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  🚀 Always learning • Always building • Always improving
+</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/output/pacman-contribution-graph.svg">
+</picture>
+
+
+---
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohamed-hihi-4826523b2/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:mohamedhihi361@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://my-portfolio-khaki-pi-90.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center"> 
+  <img src="https://komarev.com/ghpvc/?username=Aymen5285356&label=Profile%20views&color=0e75b6&style=flat" alt="Views" />
+</p>
